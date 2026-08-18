@@ -1,0 +1,21 @@
+[
+    "building_type_apartment",
+    "off_plan",
+    "living_area",
+    "latitude",
+    "longitude",
+    "transaction_month",
+    "transaction_year",
+    "region_auvergne_rhone_alpes",
+    "region_nouvelle_aquitaine",
+    "region_occitanie",
+    "region_provence_alpes_cote_dazur",
+    "region_ile_de_france",
+    "city_requested",
+    "avg_price_per_m2_previous_month",
+    "num_transactions_previous_month",
+    "interest_rate",
+    "loans_million_eur",
+    "interest_rate_change",
+    "interest_rate_acceleration"
+]
